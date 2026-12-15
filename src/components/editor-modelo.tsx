@@ -10,7 +10,7 @@ type Modelo = { id?: string; nome: string; marca: string; corpo: string; campos:
 
 const EXEMPLO = `## Partes
 
-CONTRATADA: VisioPro Tecnologia, CNPJ 35.969.774/0001-00.
+CONTRATADA: VISIOPRO TECNOLOGIA LTDA, CNPJ nº 70.622.925/0001-50, com sede na Rua Radial Norte A, nº 12, Quadra 08, Lote 12, Bairro Ayrton Senna, Vitória da Conquista – BA, CEP 45.057-220, representada por Antônio Carlos Abade Barbosa.
 
 CONTRATANTE: {{empresa}}, CNPJ {{cnpj}}, com sede em {{endereco}}, representada por {{representante}}.
 
