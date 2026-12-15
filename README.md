@@ -18,7 +18,7 @@ Cada contrato guarda: data de envio, de abertura e de assinatura; IP e navegador
 Assinatura eletrônica simples é válida entre as partes (MP 2.200-2/2001, art. 10, § 2º). Para contratos de valor alto ou que precisem de fé pública, use certificado ICP-Brasil.
 
 ## Deploy
-1. **Supabase**: rode `supabase/migrations/0001_init.sql` e `0002_modelo_padrao.sql`. Crie os usuários da equipe em Authentication > Users (não há cadastro aberto).
+1. **Supabase**: rode, em ordem, `supabase/migrations/0001_init.sql`, `0002_modelo_padrao.sql`, `0003_integracoes.sql` e `0004_contratada_visiopro_tecnologia.sql`. Crie os usuários da equipe em Authentication > Users (não há cadastro aberto).
 2. **Vercel**: variáveis do `.env.example`.
 3. **Evolution**: a instância usada para enviar está em `EVOLUTION_INSTANCIA`.
 4. **E-mail**: só é necessário se você for usar confirmação por e-mail.
